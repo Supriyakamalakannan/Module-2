@@ -12,8 +12,10 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+<img width="1267" height="211" alt="Screenshot 2026-12-18 134258" src="https://github.com/user-attachments/assets/fab4fde6-deff-4ecc-8828-cd24bcf0dd61" />
+
 
 ## Output
+<img width="1257" height="352" alt="Screenshot 2026-12-18 134307" src="https://github.com/user-attachments/assets/9907d932-d86d-4d32-93e7-308ae5817fcf" />
 
 ## Result
